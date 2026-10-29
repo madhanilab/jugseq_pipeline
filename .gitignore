@@ -1,0 +1,13 @@
+# scratch + output: reads, bowtie2 index, results all live under run/
+run/*
+!run/.gitkeep
+
+# bowtie2 indexes and alignment/read files, wherever they end up
+*.bt2
+*.fai
+*.sam
+*.bam
+*.fastq
+*.fastq.gz
+
+__pycache__/
